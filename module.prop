@@ -1,0 +1,6 @@
+id=shield-optimized
+name=SHIELD Tablet K1 Optimized
+version=1.0
+versionCode=1
+author=manuti
+description=Fusión optimizada: I/O deadline, CPU interactive tunado, zram 512MB LZO, LMK equilibrado, swapfile 512MB, VM tuning para 2GB RAM
